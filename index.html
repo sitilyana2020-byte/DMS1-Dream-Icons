@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html>
+    
+    <head>
+    <title>My Dream Icons</title>
+        
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/buzz/1.2.1/buzz.min.js"></script>
+        
+        <style>
+            body{
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    overflow: hidden;
+
+    background-image: url("img/background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    backdrop-filter: blur(8px);
+    
+}
+
+           body{
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    overflow: hidden; /* removes scrolling */
+}
+
+.row{
+    width: 90%;
+    max-width: 720px;
+    margin: 5px auto;
+    display: flex;
+    justify-content: center;
+    flex-wrap: nowrap;
+}
+
+.image-container{
+    padding: 10px;
+}
+
+.image-container img{
+    width: clamp(100px, 20vw, 150px);
+    height: auto;
+    transition: transform 0.2s ease;
+    cursor: pointer;
+}
+
+.image-container img:active{
+    transform: scale(0.95);
+    
+}
+
+
+        </style>
+    </head>
+
+    <body>
+
+
+
+        <div class="row">
+            <div class="image-container"><img id="img1" src="img/sleep.png" height="200" width="200"/></div>
+            <div class="image-container"><img id="img2" src="img/goals.png" height="200" width="200"/></div>
+            <div class="image-container"><img id="img3" src="img/dreams.png" height="200" width="200"/></div>
+        </div>
+
+        <div class="row">
+            <div class="image-container"><img id="img4" src="img/habit.png" height="200" width="200"/></div>
+            <div class="image-container"><img id="img5" src="img/calm.png" height="200" width="200"/></div>
+            <div class="image-container"><img id="img6" src="img/focus.png" height="200" width="200"/></div>
+            </div>
+
+        <div class="row">
+            <div class="image-container"><img id="img7" src="img/time.png" height="200" width="200"/></div>
+            <div class="image-container"><img id="img8" src="img/growth.png" height="200" width="200"/></div>
+            <div class="image-container"><img id="img9" src="img/reflection.png" height="200" width="200"/></div>
+        </div>
+        
+        <script>
+            var sound1 = new buzz.sound("sound/audio1.mp3");
+            var sound2 = new buzz.sound("sound/audio2.mp3");
+            var sound3 = new buzz.sound("sound/audio3.mp3");
+            var sound4 = new buzz.sound("sound/audio4.mp3");
+            var sound5 = new buzz.sound("sound/audio5.mp3");
+            var sound6 = new buzz.sound("sound/audio6.mp3");
+            var sound7 = new buzz.sound("sound/audio7.mp3");
+            var sound8 = new buzz.sound("sound/audio8.mp3");
+            var sound9 = new buzz.sound("sound/audio9.mp3");
+     
+            window.onload = function() {
+                  document.getElementById('img1').addEventListener('click', function () {
+                this.src = "img/switch1.png";
+                sound1.play();
+                setTimeout(() => {
+                    sound1.stop();
+                    this.src = "img/sleep.png";
+                }, 2200);
+            });
+
+            document.getElementById('img2').addEventListener('click', function () {
+                this.src = "img/switch2.png";
+                sound2.play();
+                setTimeout(() => {
+                    sound2.stop();
+                    this.src = "img/goals.png";
+                }, 2200);
+            });
+
+            document.getElementById('img3').addEventListener('click', function () {
+                this.src = "img/switch3.png";
+                sound3.play();
+                setTimeout(() => {
+                    sound3.stop();
+                    this.src = "img/dreams.png";
+                }, 2200);
+            });
+
+            document.getElementById('img4').addEventListener('click', function () {
+                this.src = "img/switch4.png";
+                sound4.play();
+                setTimeout(() => {
+                    sound4.stop();
+                    this.src = "img/habit.png";
+                }, 2200);
+            });
+
+            document.getElementById('img5').addEventListener('click', function () {
+                this.src = "img/switch5.png";
+                sound5.play();
+                setTimeout(() => {
+                    sound5.stop();
+                    this.src = "img/calm.png";
+                }, 2200);
+            });
+
+            document.getElementById('img6').addEventListener('click', function () {
+                this.src = "img/switch6.png";
+                sound6.play();
+                setTimeout(() => {
+                    sound6.stop();
+                    this.src = "img/focus.png";
+                }, 2200);
+            });
+
+            document.getElementById('img7').addEventListener('click', function () {
+                this.src = "img/switch7.png";
+                sound7.play();
+                setTimeout(() => {
+                    sound7.stop();
+                    this.src = "img/time.png";
+                }, 2200);
+            });
+
+            document.getElementById('img8').addEventListener('click', function () {
+                this.src = "img/switch8.png";
+                sound8.play();
+                setTimeout(() => {
+                    sound8.stop();
+                    this.src = "img/growth.png";
+                }, 2200);
+            });
+
+            document.getElementById('img9').addEventListener('click', function () {
+                this.src = "img/switch9.png";
+                sound9.play();
+                setTimeout(() => {
+                    sound9.stop();
+                    this.src = "img/reflection.png";
+                }, 2200);
+            });
+
+        };
+    </script>
+
+</body>
+</html>
